@@ -1,0 +1,26 @@
+/* src/estilos/componentes/Faq.css */
+.faq {
+  max-width: 48rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+}
+
+.faq__item {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.faq__pergunta {
+  padding: var(--espaco-2);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq__resposta {
+  margin: 0;
+  padding: 0 var(--espaco-2) var(--espaco-2);
+  color: var(--cor-texto-suave);
+}

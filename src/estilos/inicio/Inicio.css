@@ -1,0 +1,65 @@
+/* src/estilos/inicio/Inicio.css (substitui o anterior) */
+.inicio {
+  padding-top: var(--altura-topbar);
+}
+
+.inicio__cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--espaco-2);
+}
+
+.inicio__cartao {
+  padding: var(--espaco-3);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.inicio__icone {
+  font-size: 2rem;
+}
+
+.inicio__cartao-titulo {
+  margin: var(--espaco-1) 0;
+}
+
+.inicio__cartao-texto {
+  margin: 0;
+  color: var(--cor-texto-suave);
+}
+
+.inicio__passos {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-2);
+  counter-reset: passo;
+}
+
+.inicio__passo {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espaco-2);
+  counter-increment: passo;
+}
+
+.inicio__passo::before {
+  content: counter(passo);
+  flex: 0 0 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cor-primaria);
+  color: #fff;
+  font-weight: 700;
+}
+
+.inicio__passo-texto {
+  margin: 0.25rem 0 0;
+  color: var(--cor-texto-suave);
+}

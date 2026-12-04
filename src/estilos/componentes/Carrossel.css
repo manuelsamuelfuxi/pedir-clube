@@ -1,0 +1,81 @@
+/* src/estilos/componentes/Carrossel.css */
+.carrossel {
+  position: relative;
+  overflow: hidden;
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.carrossel__faixa {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carrossel__slide {
+  flex: 0 0 100%;
+  min-height: 24rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-2);
+  padding: var(--espaco-3) 4rem;
+  text-align: center;
+}
+
+.carrossel__titulo {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+}
+
+.carrossel__texto {
+  margin: 0;
+  max-width: 40rem;
+  font-size: 1.1rem;
+}
+
+.carrossel__seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.carrossel__seta--anterior {
+  left: var(--espaco-1);
+}
+
+.carrossel__seta--seguinte {
+  right: var(--espaco-1);
+}
+
+.carrossel__pontos {
+  position: absolute;
+  bottom: var(--espaco-2);
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--espaco-1);
+}
+
+.carrossel__ponto {
+  width: 0.75rem;
+  height: 0.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
+
+.carrossel__ponto--activo {
+  background: #fff;
+}

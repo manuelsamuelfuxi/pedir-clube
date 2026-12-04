@@ -1,0 +1,22 @@
+/* src/estilos/componentes/Secao.css */
+.secao {
+  padding: 4rem var(--espaco-2);
+}
+
+.secao__conteudo {
+  max-width: var(--largura-maxima);
+  margin: 0 auto;
+}
+
+.secao__titulo {
+  margin: 0 0 var(--espaco-1);
+  text-align: center;
+  color: var(--cor-primaria);
+}
+
+.secao__subtitulo {
+  max-width: 40rem;
+  margin: 0 auto var(--espaco-3);
+  text-align: center;
+  color: var(--cor-texto-suave);
+}

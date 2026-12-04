@@ -1,0 +1,40 @@
+/* src/estilos/componentes/Rodape.css */
+.rodape {
+  padding: var(--espaco-3) var(--espaco-2);
+  background: var(--cor-texto);
+  color: #fff;
+}
+
+.rodape__conteudo {
+  max-width: var(--largura-maxima);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-3);
+}
+
+.rodape__ligacoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-2);
+}
+
+.rodape__ligacao {
+  color: #fff;
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+.rodape__ligacao:hover {
+  opacity: 1;
+}
+
+.rodape__direitos {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 0.875rem;
+  opacity: 0.7;
+}

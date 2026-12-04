@@ -1,0 +1,21 @@
+/* src/estilos/global/variaveis.css */
+:root {
+  --cor-primaria: #1b8a3a;
+  --cor-primaria-escura: #14692c;
+  --cor-fundo: #f5f7f6;
+  --cor-texto: #1c2321;
+  --cor-erro: #c0392b;
+
+  --espaco-1: 0.5rem;
+  --espaco-2: 1rem;
+  --espaco-3: 1.5rem;
+
+  --raio: 0.5rem;
+
+
+    --altura-topbar: 4rem;
+  --largura-maxima: 72rem;
+  --cor-superficie: #ffffff;
+  --cor-borda: #dfe6e2;
+  --cor-texto-suave: #55625c;
+}
