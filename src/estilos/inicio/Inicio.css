@@ -1,8 +1,134 @@
-/* src/estilos/inicio/Inicio.css (substitui o anterior) */
+/* src/estilos/inicio/Inicio.css */
+
+/* ===== Página ===== */
 .inicio {
   padding-top: var(--altura-topbar);
 }
 
+/* ===== Carrossel ===== */
+.carrossel {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-primaria-escura));
+  color: #fff;
+}
+
+.carrossel__faixa {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.carrossel__slide {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  min-height: 25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-2);
+  padding: var(--espaco-3) 4rem;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+.carrossel__titulo {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.1;
+  text-shadow: 0 2px 8px rgb(0 0 0 / 0.4);
+}
+
+.carrossel__texto {
+  max-width: 40rem;
+  margin: 0;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.carrossel__seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.35);
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.carrossel__seta:hover {
+  background: var(--cor-primaria);
+}
+
+.carrossel__seta--anterior {
+  left: var(--espaco-1);
+}
+
+.carrossel__seta--seguinte {
+  right: var(--espaco-1);
+}
+
+.carrossel__pontos {
+  position: absolute;
+  bottom: var(--espaco-2);
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--espaco-1);
+}
+
+.carrossel__ponto {
+  width: 0.75rem;
+  height: 0.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.5);
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.carrossel__ponto--activo {
+  width: 2rem;
+  background: #fff;
+}
+
+/* ===== Secções ===== */
+.secao {
+  padding: 4rem var(--espaco-2);
+  scroll-margin-top: var(--altura-topbar);
+}
+
+.secao__conteudo {
+  max-width: var(--largura-maxima);
+  margin: 0 auto;
+}
+
+.secao__titulo {
+  margin: 0 0 var(--espaco-1);
+  color: var(--cor-primaria);
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  text-align: center;
+}
+
+.secao__subtitulo {
+  max-width: 40rem;
+  margin: 0 auto var(--espaco-3);
+  color: var(--cor-texto-suave);
+  text-align: center;
+}
+
+/* ===== Benefícios ===== */
 .inicio__cartoes {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
@@ -14,6 +140,13 @@
   background: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inicio__cartao:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgb(0 0 0 / 0.08);
 }
 
 .inicio__icone {
@@ -27,6 +160,11 @@
 .inicio__cartao-texto {
   margin: 0;
   color: var(--cor-texto-suave);
+}
+
+/* ===== Como funciona ===== */
+#como-funciona {
+  background: var(--cor-superficie);
 }
 
 .inicio__passos {
@@ -62,4 +200,47 @@
 .inicio__passo-texto {
   margin: 0.25rem 0 0;
   color: var(--cor-texto-suave);
+}
+
+/* ===== Perguntas frequentes ===== */
+.faq {
+  max-width: 48rem;
+  margin: var(--espaco-3) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+}
+
+.faq__item {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.faq__pergunta {
+  padding: var(--espaco-2);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq__resposta {
+  margin: 0;
+  padding: 0 var(--espaco-2) var(--espaco-2);
+  color: var(--cor-texto-suave);
+}
+
+/* ===== Telemóvel ===== */
+@media (max-width: 48rem) {
+  .carrossel__slide {
+    min-height: 26rem;
+    padding: var(--espaco-3) var(--espaco-3) 4rem;
+  }
+
+  .carrossel__seta {
+    display: none;
+  }
+
+  .secao {
+    padding: 3rem var(--espaco-2);
+  }
 }

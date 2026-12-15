@@ -1,22 +1,39 @@
 // src/paginas/inicio/dadosInicio.ts
-import type { Slide } from '../../componentes/Carrossel'
-import type { ItemFaq } from '../../componentes/Faq'
+
+import slide1 from '../../assets/imagens/inicio/slide-1.jpg'
+import slide2 from '../../assets/imagens/inicio/slide-2.jpg'
+import slide3 from '../../assets/imagens/inicio/slide-3.jpg'
+
+export interface Slide {
+  id: number
+  titulo: string
+  texto: string
+  imagem: string
+}
+
+export interface ItemFaq {
+  pergunta: string
+  resposta: string
+}
 
 export const slides: Slide[] = [
   {
     id: 1,
     titulo: 'Encontra adversários.',
     texto: 'Procura equipas por bairro, município, modalidade e formato de jogo.',
+    imagem: slide1,
   },
   {
     id: 2,
     titulo: 'Marca o jogo.',
     texto: 'Envia um pedido de clube com data, hora e campo, e acompanha a resposta.',
+    imagem: slide2,
   },
   {
     id: 3,
     titulo: 'Entra em campo.',
     texto: 'Regista os resultados, sobe nas classificações e constrói rivalidades.',
+    imagem: slide3,
   },
 ]
 

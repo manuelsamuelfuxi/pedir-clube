@@ -1,10 +1,9 @@
 // src/componentes/Topbar.tsx
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import Logotipo from './Logotipo'
-import Botao from './Botao'
+import { useNavigate, Link } from 'react-router-dom'
 import { ligacoesPrincipais } from '../rotas/ligacoes'
 import '../estilos/componentes/Topbar.css'
+import logotipo from '../assets/imagens/logotipo.png'
 
 export default function Topbar() {
   const [aberto, setAberto] = useState(false)
@@ -13,7 +12,9 @@ export default function Topbar() {
   return (
     <header className="topbar">
       <div className="topbar__conteudo">
-        <Logotipo />
+        <Link to="/" className="topbar__logotipo">
+  <img src={logotipo} alt="Pedir Clube" className="topbar__imagem" />
+</Link>
 
         <button
           className="topbar__hamburguer"
@@ -36,10 +37,13 @@ export default function Topbar() {
             </a>
           ))}
           <div className="topbar__accoes">
-            <Botao variante="secundario" onClick={() => navegar('/entrar')}>
-              Entrar
-            </Botao>
-            <Botao onClick={() => navegar('/registo')}>Criar conta</Botao>
+          
+  <button type="button" className="botao botao--secundario" onClick={() => navegar('/entrar')}>
+    Entrar
+  </button>
+  <button type="button" className="botao botao--primario" onClick={() => navegar('/registo')}>
+    Criar conta
+  </button>
           </div>
         </nav>
       </div>

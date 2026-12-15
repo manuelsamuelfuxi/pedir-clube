@@ -69,3 +69,13 @@
     display: flex;
   }
 }
+
+.topbar__logotipo {
+  display: flex;
+  align-items: center;
+}
+
+.topbar__imagem {
+  height: 2.5rem;
+  width: auto;
+}
